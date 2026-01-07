@@ -1,24 +1,29 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react'
+import Student from './components/Student.js';
+import Counter from './components/Counter.js';
+import Login from './components/Login.js';
+import Notification from './components/Notification.js';
+import Toggle from './components/Toggle.js';
+import ThemeToggle from './components/ThemeToggle.js';
+import List from './components/List.js';
+import Form from './components/Form.js';
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+    <Student name="yazhini" 
+      course="cse" grade="A" />
+      <Student name="lavender" 
+      course="cse" grade="o" /> 
+     <Notification/>
+    <Counter/> 
+    <Login/>
+    <Toggle/> 
+    <Form/>
+   <ThemeToggle/>
+    <List/>
+    </>
   );
 }
 
